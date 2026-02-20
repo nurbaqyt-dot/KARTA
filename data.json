@@ -1,0 +1,22 @@
+{
+  "ip": "192.212.174.101",
+  "location": {
+    "country": "US",
+    "region": "NY",
+    "city": "Brooklyn",
+    "lat": 43.7311,
+    "lng": 7.42,
+    "postalCode": "10001",
+    "timezone": "-05:00",
+    "geonameId": 5128581
+  },
+  "domains": ["starlink.com", "spacex.com"],
+  "as": {
+    "asn": 14593,
+    "name": "SPACEX-STARLINK",
+    "route": "192.212.174.0/24",
+    "domain": "https://www.starlink.com/",
+    "type": "Content"
+  },
+  "isp": "SpaceX Starlink"
+}

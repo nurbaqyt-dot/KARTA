@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Frontend Mentor | IP Address Tracker</title>
+  </head>
+  <body>
+    <main class="app-container">
+      <header class="header">
+        <h1>IP Address Tracker</h1>
+        <div class="search-container">
+          <input type="text" id="search-input" placeholder="Search..." />
+          <button id="search-btn">></button>
+        </div>
+      </header>
+
+      <section class="info-card">
+        <div class="info-item">
+          <p class="label">IP ADRESS</p>
+          <p id="ip-display" class="value">-</p>
+        </div>
+        <div class="info-item">
+          <p class="label">LOCATION</p>
+          <p id="location-display" class="value">-</p>
+        </div>
+        <div class="info-item">
+          <p class="label">TIMEZONE</p>
+          <p id="timezone-display" class="value">-</p>
+        </div>
+        <div class="info-item">
+          <p class="label">ISP</p>
+          <p id="isp-display" class="value">-</p>
+        </div>
+      </section>
+      <div id="map"></div>
+    </main>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
